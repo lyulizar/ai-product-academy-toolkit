@@ -9,7 +9,7 @@ I'm Liza Yulizar, a Product Manager.
 - 🚀 My favorite product is Splitwise
 
 ## My goal
-I want to use GitHub to [your goal].
+I want to use GitHub to explore and have fun with vibe coding.
 
 ## Connect with me
 [My LinkedIn](https://www.linkedin.com/in/lizayuliarti/)
